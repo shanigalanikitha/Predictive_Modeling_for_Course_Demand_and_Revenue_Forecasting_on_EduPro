@@ -1,53 +1,46 @@
 # 📊 Predictive Modeling for Course Demand and Revenue Forecasting on EduPro
 
-## 📌 Project Overview
+## 📖 Project Overview
 
-This project uses Machine Learning to predict:
+This project predicts course enrollment demand and course revenue for an online learning platform called **EduPro** using Machine Learning.
 
-- 🎯 Course Enrollment Demand
-- 💰 Course Revenue
-
-for an online learning platform called **EduPro**.
-
-The dashboard helps educational organizations make data-driven decisions regarding course planning, pricing strategies, and instructor allocation.
+The application helps educational platforms make data-driven decisions regarding course planning, pricing strategies, instructor allocation, and revenue forecasting.
 
 ---
 
-# 🚀 Features
+## 🎯 Objectives
 
-- Dataset Overview
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Enrollment Prediction
-- Revenue Prediction
-- Machine Learning Model Comparison
-- Interactive Streamlit Dashboard
+- Predict expected student enrollment.
+- Predict expected course revenue.
+- Perform Exploratory Data Analysis (EDA).
+- Compare multiple Machine Learning models.
+- Deploy an interactive Streamlit dashboard.
 
 ---
 
-# 🛠 Technologies Used
+## 🛠 Technologies Used
 
 - Python
 - Pandas
 - NumPy
-- Scikit-learn
 - Matplotlib
 - Seaborn
-- Streamlit
+- Scikit-learn
 - Joblib
+- Streamlit
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-```
+```text
 Predictive_Modeling_for_Course_Demand_and_Revenue_Forecasting_on_EduPro
 │
 ├── app/
 │   └── app.py
 │
 ├── data/
-│   └── EduPro_Online_Platform.csv
+│   └── EduPro_Online_Platform.xlsx
 │
 ├── models/
 │   ├── enrollment_model.pkl
@@ -71,72 +64,55 @@ Predictive_Modeling_for_Course_Demand_and_Revenue_Forecasting_on_EduPro
 
 ---
 
-# 📊 Machine Learning Workflow
+## 📊 Exploratory Data Analysis
 
-1. Load Dataset
-2. Data Cleaning
-3. Feature Engineering
-4. Exploratory Data Analysis
-5. Data Encoding
-6. Train-Test Split
-7. Model Training
-8. Model Evaluation
-9. Save Best Models
-10. Build Streamlit Dashboard
+The project includes the following visualizations:
+
+- Course Category Distribution
+- Course Level Distribution
+- Course Price Distribution
+- Course Rating Distribution
+- Enrollment by Category
+- Revenue by Category
+- Teacher Rating Distribution
+- Top 10 Courses by Revenue
+- Correlation Heatmap
 
 ---
 
-# 🤖 Machine Learning Models Used
+## 🤖 Machine Learning Models
 
 ### Enrollment Prediction
 
+Models Evaluated:
+
 - Linear Regression
 - Ridge Regression
-- Lasso Regression ✅ Selected Model
-- Random Forest Regressor
-- Gradient Boosting Regressor
-
-### Revenue Prediction
-
-- Linear Regression
-- Ridge Regression ✅ Selected Model
 - Lasso Regression
 - Random Forest Regressor
 - Gradient Boosting Regressor
 
----
-
-# 📈 Evaluation Metrics
-
-- MAE (Mean Absolute Error)
-- RMSE (Root Mean Squared Error)
-- R² Score
+✅ Selected Model: **Lasso Regression**
 
 ---
 
-# ▶️ How to Run the Project
+### Revenue Prediction
 
-## Clone Repository
+Models Evaluated:
 
-```bash
-git clone <repository-link>
-```
+- Linear Regression
+- Ridge Regression
+- Lasso Regression
+- Random Forest Regressor
+- Gradient Boosting Regressor
 
-## Install Requirements
-
-```bash
-pip install -r requirements.txt
-```
-
-## Run Streamlit
-
-```bash
-streamlit run app/app.py
-```
+✅ Selected Model: **Ridge Regression**
 
 ---
 
-# 📸 Dashboard Modules
+## 💻 Streamlit Dashboard
+
+The deployed dashboard includes:
 
 - 🏠 Home
 - 📊 Dataset Overview
@@ -148,16 +124,66 @@ streamlit run app/app.py
 
 ---
 
-# 🎯 Project Objective
+## 🚀 How to Run
 
-To help EduPro forecast future course demand and expected revenue using Machine Learning, enabling smarter business decisions.
+Clone the repository
+
+```bash
+git clone https://github.com/shanigalanikitha/Predictive_Modeling_for_Course_Demand_and_Revenue_Forecasting_on_EduPro.git
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application
+
+```bash
+streamlit run app/app.py
+```
 
 ---
 
-# 👩‍💻 Author
+## 🌐 Live Demo
+
+**Streamlit Application**
+
+https://edupro-demand-revenue-forecasting.streamlit.app
+
+---
+
+## 📈 Results
+
+### Enrollment Prediction
+
+- Best Model: **Lasso Regression**
+- MAE: **9.64**
+- RMSE: **12.32**
+- R² Score: **0.17**
+
+### Revenue Prediction
+
+- Best Model: **Ridge Regression**
+- R² Score: **0.97**
+
+---
+
+## 🚀 Future Improvements
+
+- Deep Learning models
+- Real-time database integration
+- User Authentication
+- Cloud database support
+- Automated model retraining
+
+---
+
+## 👩‍💻 Author
 
 **Shanigala Nikitha Yadav**
 
 B.Tech – Computer Science Engineering
 
-Artificial Intelligence | Machine Learning | Generative AI
+Machine Learning | Data Science | Artificial Intelligence
