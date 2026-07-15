@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2 Score
+Linear Regression,3856.63,4703.81,0.97
+Ridge Regression,3294.64,4132.3,0.98
+Lasso Regression,3822.79,4669.99,0.97
+Random Forest,3033.69,4996.34,0.97
+Gradient Boosting,2878.96,4558.26,0.97
